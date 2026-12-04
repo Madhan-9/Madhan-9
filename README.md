@@ -47,16 +47,7 @@ A motivated Information Technology undergraduate with a strong foundation in pro
 
 <p align="left">   <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" /> </p>
 
-### Core Concepts
 
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Software Development Life Cycle (SDLC)
-- Software Testing
-- REST APIs
-- Basic Machine Learning Concepts
-
----
 
 
 
