@@ -64,6 +64,6 @@ A motivated Information Technology undergraduate with a strong foundation in pro
 
 ---
 
-<p align="center">   <b>✨ Learning | Building | Innovating | Growing ✨</b> </p>
+<!-- <p align="center">   <b>✨ Learning | Building | Innovating | Growing ✨</b> </p> -->
 
 <p align="center">   ⭐ Thanks for visiting my GitHub profile! ⭐ </p>
