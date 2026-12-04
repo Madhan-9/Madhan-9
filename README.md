@@ -6,15 +6,12 @@
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Madhan's GitHub Stats" />
+## 📊 GitHub Statistics
 
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9&layout=donut&theme=tokyonight&hide_border=true"
-    alt="Top Languages" />
-</p>
+\<p align="center">   \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=Madhan-9\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
+
+&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Madhan-9&layout=donut&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=Madhan-9\&layout=donut\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
 
 ---
 
