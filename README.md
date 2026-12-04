@@ -4,16 +4,7 @@
 
 <p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9B72F2&center=true&vCenter=true&width=650&lines=Java+Developer;Aspiring+Full+Stack+Developer;AI%2FML+Enthusiast;Information+Technology+Student;Always+Learning+New+Technologies" alt="Typing SVG" /> </p>
 
-<h2 align="center">📊 GitHub Statistics</h2>
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=Madhan-9\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
-
-&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Madhan-9&layout=donut&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=Madhan-9\&layout=donut\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
-
-
----
 
 ## 👨‍💻 About Me
 
