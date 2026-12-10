@@ -2,9 +2,7 @@
 
 ### Aspiring Full Stack Developer | Java | Web Development | AI/ML Enthusiast
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,30&height=200&section=header&text=Madhan%20Sankarasetty&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20,24,30\&height=200\&section=header\&text=Madhan%20Sankarasetty\&fontSize=40\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%" /> \</p>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=9B72F2&center=true&vCenter=true&width=700&lines=Java+Developer;Aspiring+Full+Stack+Developer;AI%2FML+Enthusiast;Information+Technology+Student;Building+Real-World+Projects;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=9B72F2\&center=true\&vCenter=true\&width=700\&lines=Java+Developer;Aspiring+Full+Stack+Developer;AI%2FML+Enthusiast;Information+Technology+Student;Building+Real-World+Projects;Always+Learning+New+Technologies)" alt="Typing SVG" /> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9B72F2&center=true&vCenter=true&width=650&lines=Java+Developer;Aspiring+Full+Stack+Developer;AI%2FML+Enthusiast;Information+Technology+Student;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=9B72F2\&center=true\&vCenter=true\&width=650\&lines=Java+Developer;Aspiring+Full+Stack+Developer;AI%2FML+Enthusiast;Information+Technology+Student;Always+Learning+New+Technologies)" alt="Typing SVG" /> \</p>
 
 ---
 
@@ -25,27 +23,29 @@ I'm an enthusiastic Information Technology undergraduate at **Seshadri Rao Gudla
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" alt="Java Python JavaScript" />
+\</p>
 
-### Frontend Development
+### 🌐 Frontend Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" alt="HTML CSS React" /> \</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express,dotnet](https://skillicons.dev/icons?i=spring,nodejs,express,dotnet)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express,dotnet](https://skillicons.dev/icons?i=spring,nodejs,express,dotnet)" alt="Spring Boot Node.js Express .NET" /> \</p>
 
-### Databases
+### 🗄️ Databases
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" alt="MySQL MongoDB" /> \</p>
 
-### Tools & Platforms
+### 🔧 Tools & Platforms
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,idea](https://skillicons.dev/icons?i=git,github,vscode,postman,idea)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,idea](https://skillicons.dev/icons?i=git,github,vscode,postman,idea)" alt="Git GitHub VS Code Postman IntelliJ IDEA" /> \</p>
 
-### Core Concepts
+### 📚 Core Concepts
 
 - Object-Oriented Programming (OOP)
 - Data Structures and Algorithms (Fundamentals)
@@ -58,19 +58,21 @@ I'm an enthusiastic Information Technology undergraduate at **Seshadri Rao Gudla
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Madhan-9&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Madhan-9\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/Madhan-9?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Madhan-9?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />   \<img src="[https://img.shields.io/github/repos/Madhan-9?label=Public%20Repositories&style=for-the-badge&color=success](https://img.shields.io/github/repos/Madhan-9?label=Public%20Repositories\&style=for-the-badge\&color=success)" alt="Public Repositories" /> \</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Madhan-9&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Madhan-9\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/Madhan-9?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Madhan-9?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />   \<img src="[https://img.shields.io/badge/GitHub-Active%20Developer-purple?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Active%20Developer-purple?style=for-the-badge\&logo=github)" alt="GitHub Developer" /> \</p>
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Madhan-9\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Madhan-9\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
 
 ---
 
 ## 🔥 GitHub Contribution Streak
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Madhan-9&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Madhan-9\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Madhan-9&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Madhan-9\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Madhan-9&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Madhan-9\&theme=tokyonight)" width="95%" alt="Contribution Activity" /> \</p>
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Madhan-9&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Madhan-9\&theme=tokyonight)" width="95%" alt="GitHub Contribution Activity" /> \</p>
 
 ---
 
@@ -81,27 +83,27 @@ I'm an enthusiastic Information Technology undergraduate at **Seshadri Rao Gudla
 - AI-powered scrap identification and recycling marketplace.
 - Integrates image-based waste classification with a digital marketplace.
 - Technologies: Java, Spring Boot, React, MongoDB, Python, FastAPI, YOLO.
-- Repository: [EcoScrap AI – Add your repository link here](https://github.com/Madhan-9)
+- 🔗 [View GitHub Repositories](https://github.com/Madhan-9)
 
 ### 2. OptiCrop – Smart Agricultural Production Optimization
 
 - Machine learning-based crop recommendation system.
 - Uses soil nutrients and environmental parameters to suggest suitable crops.
 - Technologies: Python, Machine Learning, Scikit-learn, FastAPI.
-- Repository: [OptiCrop – Add your repository link here](https://github.com/Madhan-9)
+- 🔗 [View GitHub Repositories](https://github.com/Madhan-9)
 
 ### 3. SmartQuiz Portal
 
 - An interactive quiz platform with student, teacher and parent functionalities.
 - Includes quiz management and performance tracking.
 - Technologies: React, Supabase.
-- Repository: [SmartQuiz – Add your repository link here](https://github.com/Madhan-9)
+- 🔗 [View GitHub Repositories](https://github.com/Madhan-9)
 
 ### 4. .NET Full Stack Training Progress
 
 - Documenting daily learning activities, HTML, CSS and development exercises.
-- Technologies: HTML, CSS, JavaScript, .NET learning.
-- Repository: [.NET Full Stack Work Progress](https://github.com/Madhan-9/.Net-Full-Stack-Work-Progress)
+- Technologies: HTML, CSS, JavaScript and .NET.
+- 🔗 [View Repository](https://github.com/Madhan-9/.Net-Full-Stack-Work-Progress)
 
 ---
 
@@ -115,13 +117,13 @@ I'm an enthusiastic Information Technology undergraduate at **Seshadri Rao Gudla
 - Tata – Data Visualization.
 - Salesforce – Agentforce Specialist.
 - NPTEL – IoT Industry 4.0.
-- Maintaining a CGPA of 9.22/10.
+- Academic CGPA: 9.22/10.
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Madhan-9](https://github.com/Madhan-9)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/madhan-sankarasetty-28ab29347/](https://www.linkedin.com/in/madhan-sankarasetty-28ab29347/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" alt="LinkedIn"/>   \</a>   \<a href="mailto\:sankarasettymadhan0\@gmail.com">     \<img src="[https://img.icons8.com/color/48/gmail-new.png](https://img.icons8.com/color/48/gmail-new.png)" width="45" alt="Gmail"/>   \</a> \</p>
+\<p align="left">   \<a href="[https://github.com/Madhan-9](https://github.com/Madhan-9)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/madhan-sankarasetty-28ab29347/](https://www.linkedin.com/in/madhan-sankarasetty-28ab29347/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" alt="LinkedIn" />   \</a>   \<a href="mailto\:sankarasettymadhan0\@gmail.com">     \<img src="[https://img.icons8.com/color/48/gmail-new.png](https://img.icons8.com/color/48/gmail-new.png)" width="45" alt="Gmail" />   \</a> \</p>
 
 📧 **Email:** [sankarasettymadhan0@gmail.com](mailto\:sankarasettymadhan0@gmail.com)
 
