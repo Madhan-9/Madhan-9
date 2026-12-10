@@ -20,16 +20,7 @@ A motivated Information Technology undergraduate with a strong foundation in pro
 - 📍 From Palnadu, Andhra Pradesh, India.
 
 ---
-
-## 📊 GitHub Overview
-
-<p align="center">   <img src="https://komarev.com/ghpvc/?username=Madhan-9&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />   <a href="https://github.com/Madhan-9">     <img src="https://img.shields.io/github/followers/Madhan-9?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />   </a> </p>
-
-<p align="center">   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Madhan-9&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> </p>
-
----
-
-## 🛠️ Languages and Tools
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
@@ -46,6 +37,37 @@ A motivated Information Technology undergraduate with a strong foundation in pro
 ### Currently Learning
 
 <p align="left">   <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" /> </p>
+
+---
+## 📊 GitHub Overview
+
+<p align="center">   <img src="https://komarev.com/ghpvc/?username=Madhan-9&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />   <a href="https://github.com/Madhan-9">     <img src="https://img.shields.io/github/followers/Madhan-9?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />   </a> </p>
+
+<p align="center">   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Madhan-9&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> </p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Madhan-9&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Madhan-9?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/repos/Madhan-9?label=Public%20Repositories&style=for-the-badge&color=success" alt="Public Repositories" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Madhan's GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
+---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Madhan-9&theme=tokyonight&hide_border=true" alt="Madhan's GitHub Contribution Streak" />
+</p>
+
+---
 
 
 
