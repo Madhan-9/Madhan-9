@@ -28,17 +28,13 @@ A motivated Information Technology undergraduate with a strong foundation in pro
 </p>
 
 ---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Madhan-9&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Madhan-9?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMadhan-9&query=%24.public_repos&label=Public%20Repositories&color=success" alt="Public Repositories" />
-</p>
+  <img src="https://github-stats-extended.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Statistics" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Madhan-9&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-9&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Madhan-9&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages" />
 </p>
 
 ---
